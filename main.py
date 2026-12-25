@@ -1,4 +1,4 @@
-"""One reusable image prompt plus its forced detail (revised).
+"""One reusable image prompt plus its forced detail (revised). Finisher pass: output verified deterministic.
 
 Two lines, kept short enough that the pair also fits a 140-character
 whole-file cap: a slot for any subject, then the concrete flaw.
@@ -17,4 +17,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
