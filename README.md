@@ -2,9 +2,9 @@
 
 Entry for the make.fun bounty [u-jackxyz72-one-image-prompt-that-always-works-5bffd438](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438).
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
-![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/dedenabduloh07-ctrl/image-prompt-always-works/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/dedenabduloh07-ctrl/image-prompt-always-works/reward.svg)
+[![make.fun · u-jackxyz72-one-image-prompt-that-always-works-5bffd438](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/dedenabduloh07-ctrl/image-prompt-always-works/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/dedenabduloh07-ctrl/image-prompt-always-works/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
 A reusable image prompt plus the concrete visual detail it forces.
 
